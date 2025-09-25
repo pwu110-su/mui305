@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EGgskriiXX - Official Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .hero {
+      height: 100vh;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .hero-video {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      z-index: 1;
+      pointer-events: none; 
+    }
+
+    
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5); /* Adjust opacity as needed */
+      z-index: 2;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3; /* Increased z-index to appear above the overlay */
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    .artist-name {
+      font-size: 8vw;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      margin-bottom: 20px;
+      background: linear-gradient(45deg, #ff3366, #00ffff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    .latest-release {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+    }
+
+    .cta-button {
+      padding: 15px 40px;
+      font-size: 1.2rem;
+      background: rgba(255,255,255,0.1);
+      border: 2px solid #fff;
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(5px);
+    }
+
+    .cta-button:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px #fff,
+                     0 0 20px #fff,
+                     0 0 30px #ff3366;
+      }
+      to {
+        text-shadow: 0 0 20px #fff,
+                     0 0 30px #00ffff,
+                     0 0 40px #00ffff;
+      }
+    }
+
+    .sound-bar {
+      display: flex;
+      gap: 5px;
+      margin-top: 20px;
+    }
+
+    .bar {
+      width: 4px;
+      height: 20px;
+      background: #fff;
+      animation: sound 1s ease infinite;
+    }
+
+    @keyframes sound {
+      0% { height: 20px; }
+      50% { height: 40px; }
+      100% { height: 20px; }
+    }
+
+    .bar:nth-child(2) { animation-delay: 0.2s; }
+    .bar:nth-child(3) { animation-delay: 0.4s; }
+    .bar:nth-child(4) { animation-delay: 0.6s; }
+    .bar:nth-child(5) { animation-delay: 0.8s; }
+      .nav-menu {
+          position: fixed;
+          top: 30px;
+          right: 50px;
+          z-index: 1000;
+      }
+
+      .nav-menu ul {
+          display: flex;
+          gap: 40px;
+          list-style: none;
+      }
+
+      .nav-menu a {
+          color: white;
+          text-decoration: none;
+          font-size: 1.2rem;
+          font-weight: 500;
+          text-transform: uppercase;
+          letter-spacing: 2px;
+          transition: all 0.3s ease;
+      }
+
+      .nav-menu a:hover {
+          color: #00ffff;
+          text-shadow: 0 0 10px #00ffff;
+      }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <iframe 
+      class="hero-video"
+      src="https://www.youtube.com/embed/gqZ42ffcgSw?autoplay=1&mute=1&loop=1&playlist=gqZ42ffcgSw&controls=0&showinfo=0"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+    <div class="hero-content">
+      <h1 class="artist-name">EGgskriiXX</h1>
+      <p class="latest-release">Latest Release: "他媽的這個世界不愛我了"</p>
+      <a href="https://www.youtube.com/@eggskriixx1258/featured" target="_blank" class="cta-button">Listen Now</a>
+      <div class="sound-bar">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </div>
+  </div>
+  <nav class="nav-menu">
+    <ul>
+      <li><a href="mui305.html">Home</a></li>
+      <li><a href="aboutme.html">About Me</a></li>
+      <li><a href="single.html">Songs</a></li>
+      <li><a href="merch.html">Merch</a></li>
+    </ul>
+  </nav>
+  <script>
+    document.querySelector('.artist-name').addEventListener('mouseover', () => {
+    });
+
+    // Add smooth scroll for navigation
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>

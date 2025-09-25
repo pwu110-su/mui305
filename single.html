@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruce's Music Releases</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header {
+        text-align: center;
+        margin-bottom: 50px;
+        margin-top: 70px; 
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            color: #00ffff;
+            text-shadow: 0 0 10px rgba(255, 105, 180, 0.3);
+            margin-bottom: 20px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            color: #e0e0e0;
+        }
+
+        .music-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .music-item {
+            background: #252525;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .music-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .music-image {
+            width: 100%;
+            height: 300px;
+            background: #333;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .music-image img {
+            width: 250px;
+            height: 200px;
+        }
+
+        .music-info h3 {
+            color: #00ffff;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .release-date {
+            font-size: 1.1em;
+            color: #fff;
+            margin: 10px 0;
+        }
+
+        .listen-btn {
+            background: #00ffff;
+            color: #1a1a1a;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .listen-btn:hover {
+            background: #00ffff;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .music-grid {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+        }
+        .nav-menu {
+          position: fixed;
+          top: 30px;
+          right: 50px;
+          z-index: 1000;
+      }
+
+      .nav-menu ul {
+          display: flex;
+          gap: 40px;
+          list-style: none;
+      }
+
+      .nav-menu a {
+          color: white;
+          text-decoration: none;
+          font-size: 1.2rem;
+          font-weight: 500;
+          text-transform: uppercase;
+          letter-spacing: 2px;
+          transition: all 0.3s ease;
+      }
+
+      .nav-menu a:hover {
+          color: #00ffff;
+          text-shadow: 0 0 10px #00ffff;
+      }
+    </style>
+</head>
+<body>
+    <nav class="nav-menu">
+        <ul>
+            <li><a href="mui305.html">Home</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="single.html">Songs</a></li>
+            <li><a href="merch.html">Merch</a></li>
+        </ul>
+      </nav>
+    <div class="container">
+        <div class="header">
+            <h1>EGgskriiXX's Music Releases</h1>
+            <p>Explore EGgskriiXX's music journey through his singles and collaborations</p>
+        </div>
+
+        <div class="music-grid">
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="01.png" alt="回眸">
+                </div>
+                <div class="music-info">
+                    <h3>回眸</h3>
+                    <p class="release-date">Released: 2024/9/7</p>
+                    <a href="https://www.youtube.com/watch?v=6WJl6v82dPE" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="02.png" alt="翅膀">
+                </div>
+                <div class="music-info">
+                    <h3>翅膀</h3>
+                    <p class="release-date">Released: 2024/9/7</p>
+                    <a href="https://www.youtube.com/watch?v=hgxDtYbH5zU" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="17.png" alt="我們之間沒有愛了吧 feat.GEKYUMENOSAD">
+                </div>
+                <div class="music-info">
+                    <h3>我們之間沒有愛了吧 feat.GEKYUMENOSAD</h3>
+                    <p class="release-date">Released: 2024/6/28</p>
+                    <a href="https://www.youtube.com/watch?v=3RQuQVhhFJ4" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="03.png" alt="20">
+                </div>
+                <div class="music-info">
+                    <h3>20</h3>
+                    <p class="release-date">Released: 2024/5/22</p>
+                    <a href="https://www.youtube.com/watch?v=eRWTOSAgrXU" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="04.png" alt="他媽的這個世界不愛我了">
+                </div>
+                <div class="music-info">
+                    <h3>他媽的這個世界不愛我了</h3>
+                    <p class="release-date">Released: 2024/4/1</p>
+                    <a href="https://www.youtube.com/watch?v=gqZ42ffcgSw" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="05.png" alt="你把它全都帶走">
+                </div>
+                <div class="music-info">
+                    <h3>你把它全都帶走</h3>
+                    <p class="release-date">Released: 2024/3/16</p>
+                    <a href="https://www.youtube.com/watch?v=_NvT_9iaLjU" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="06.png" alt="在聖誕夜嫁給我，好嗎？">
+                </div>
+                <div class="music-info">
+                    <h3>在聖誕夜嫁給我，好嗎？</h3>
+                    <p class="release-date">Released: 2023/12/24</p>
+                    <a href="https://www.youtube.com/watch?v=WRSLFtfXBfw" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="14.png" alt="嘻癮力">
+                </div>
+                <div class="music-info">
+                    <h3>嘻癮力</h3>
+                    <p class="release-date">Released: 2023/12/15</p>
+                    <a href="https://www.youtube.com/watch?v=XgJvJ17bQC0" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="07.png" alt="你的心還有我嗎???🫵🏻">
+                </div>
+                <div class="music-info">
+                    <h3>你的心還有我嗎???🫵🏻</h3>
+                    <p class="release-date">Released: 2023/11/25</p>
+                    <a href="https://www.youtube.com/watch?v=Re--cdMN-HA" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="08.png" alt="我不會放開你的手...">
+                </div>
+                <div class="music-info">
+                    <h3>我不會放開你的手...</h3>
+                    <p class="release-date">Released: 2023/8/22</p>
+                    <a href="https://www.youtube.com/watch?v=WPBbCzM7inE" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="09.png" alt="沒錢也可以很酷">
+                </div>
+                <div class="music-info">
+                    <h3>沒錢也可以很酷</h3>
+                    <p class="release-date">Released: 2023/7/21</p>
+                    <a href="https://www.youtube.com/watch?v=SvxH9G8iiso" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="16.png" alt="豬肉雙蛋堡 feat.Lidawn">
+                </div>
+                <div class="music-info">
+                    <h3>豬肉雙蛋堡 feat.Lidawn</h3>
+                    <p class="release-date">Released: 2023/7/10</p>
+                    <a href="https://www.youtube.com/watch?v=AfuvVKqDa5Y" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="10.png" alt="我想你了">
+                </div>
+                <div class="music-info">
+                    <h3>我想你了</h3>
+                    <p class="release-date">Released: 2023/5/20</p>
+                    <a href="https://www.youtube.com/watch?v=86qhv1EzBwY" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="11.png" alt="墜">
+                </div>
+                <div class="music-info">
+                    <h3>墜</h3>
+                    <p class="release-date">Released: 2023/5/17</p>
+                    <a href="https://www.youtube.com/watch?v=_3QfJnyB3Yg" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="12.png" alt="備胎💔">
+                </div>
+                <div class="music-info">
+                    <h3>備胎💔</h3>
+                    <p class="release-date">Released: 2022/12/30</p>
+                    <a href="https://www.youtube.com/watch?v=eGBlAfQT_Dw" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="13.png" alt="想要忘記妳所以我假裝自己是一盤烤肉">
+                </div>
+                <div class="music-info">
+                    <h3>想要忘記妳所以我假裝自己是一盤烤肉</h3>
+                    <p class="release-date">Released: 2022/11/22</p>
+                    <a href="https://www.youtube.com/watch?v=3T7HQFlEATw" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="music-item">
+                <div class="music-image">
+                    <img src="15.png" alt="not ok">
+                </div>
+                <div class="music-info">
+                    <h3>not OK (ft.ada)</h3>
+                    <p class="release-date">Released: 2022/11/21</p>
+                    <a href="https://www.youtube.com/watch?v=WS_9U8D-YTs" target="_blank">
+                        <button class="listen-btn">Listen Now</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

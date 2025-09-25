@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Bruce Chang</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .image-section {
+        flex: 1;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 40px; /* Adjust this value as needed */
+        }
+
+        .content-section {
+            flex: 2;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .profile-image {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+            transition: transform 0.3s ease;
+            margin-bottom: 20px;
+        }
+
+        .profile-image:hover {
+            transform: scale(1.02);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            margin-top: 5s0px;
+            color: #00ffff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        .highlight {
+            color: #00ffff;
+            font-weight: bold;
+        }
+
+        .skills {
+            margin-top: 30px;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill-tag {
+            background-color: rgba(0, 255, 255, 0.1);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            border: 1px solid #00ffff;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            
+            .image-section, .content-section {
+                padding: 20px;
+            }
+        }
+        .nav-menu {
+          position: fixed;
+          top: 30px;
+          right: 50px;
+          z-index: 1000;
+      }
+
+      .nav-menu ul {
+          display: flex;
+          gap: 40px;
+          list-style: none;
+      }
+
+      .nav-menu a {
+          color: white;
+          text-decoration: none;
+          font-size: 1.2rem;
+          font-weight: 500;
+          text-transform: uppercase;
+          letter-spacing: 2px;
+          transition: all 0.3s ease;
+      }
+
+      .nav-menu a:hover {
+          color: #00ffff;
+          text-shadow: 0 0 10px #00ffff;
+      }
+    </style>
+</head>
+<body>
+    <nav class="nav-menu">
+        <ul>
+            <li><a href="mui305.html">Home</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="single.html">Songs</a></li>
+            <li><a href="merch.html">Merch</a></li>
+        </ul>
+      </nav>
+    <div class="container">
+        <div class="image-section">
+            <img src="bruce.png" alt="Bruce Chang" class="profile-image">
+        </div>
+        <div class="content-section">
+            <h1>Bruce Chang (EGgskriiXX)</h1>
+            <div class="subtitle">Student • Musician • Engineer</div>
+            
+            <p>Hey there! I'm <span class="highlight">Bruce Chang</span>, also known as <span class="highlight">EGgskriiXX</span> in the music world. I'm currently pursuing my degree in Electrical Engineering in Taiwan, but my true passion lies in creating music that moves people.</p>
+            
+            <p>For years, I've been crafting my own unique sound, blending different genres and experimenting with various musical styles. While I'm dedicated to my engineering studies, my ultimate goal is to establish myself as a professional musician and share my creative vision with the world.</p>
+            
+            <p>My journey as a musician began several years ago, and I've been consistently working on improving my craft. I believe in creating music that not only sounds good but also connects with people on an emotional level.</p>
+            
+            <div class="skills">
+                <h2>Skills & Interests</h2>
+                <div class="skills-list">
+                    <span class="skill-tag">Music Production</span>
+                    <span class="skill-tag">Electrical Engineering</span>
+                    <span class="skill-tag">Sound Design</span>
+                    <span class="skill-tag">Digital Audio</span>
+                    <span class="skill-tag">Music Composition</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

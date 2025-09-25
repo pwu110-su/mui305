@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EGgskriiXX Merch Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            margin-top: 70px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            color: #00ffff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+            margin-bottom: 20px;
+            margin-top: 70px;
+        }
+
+        .merch-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .merch-item {
+            background: #252525;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .merch-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .merch-image {
+            width: 100%;
+            height: 300px;
+            background: #333;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .merch-image img {
+            width: 120px;
+            height: 120px;
+        }
+
+        .merch-info h3 {
+            color: #00ffff;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .price {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #fff;
+            margin: 15px 0;
+        }
+
+        .buy-btn {
+            background: #00ffff;
+            color: #1a1a1a;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .buy-btn:hover {
+            background: #00cccc;
+            transform: scale(1.05);
+        }
+
+        .logo-overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .t-shirt .logo-overlay img {
+            width: 250px;
+            height: 250px;
+        }
+
+        .hoodie .logo-overlay img {
+            width: 180px;
+            height: 180px;
+        }
+
+        .cap .logo-overlay img {
+            width: 180px;
+            height: 180px;
+        }
+
+        @media (max-width: 768px) {
+            .merch-grid {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+        }
+        .nav-menu {
+          position: fixed;
+          top: 30px;
+          right: 50px;
+          z-index: 1000;
+      }
+
+      .nav-menu ul {
+          display: flex;
+          gap: 40px;
+          list-style: none;
+      }
+
+      .nav-menu a {
+          color: white;
+          text-decoration: none;
+          font-size: 1.2rem;
+          font-weight: 500;
+          text-transform: uppercase;
+          letter-spacing: 2px;
+          transition: all 0.3s ease;
+      }
+
+      .nav-menu a:hover {
+          color: #00ffff;
+          text-shadow: 0 0 10px #00ffff;
+      }
+    </style>
+</head>
+<body>
+    <nav class="nav-menu">
+        <ul>
+          <li><a href="mui305.html">Home</a></li>
+          <li><a href="aboutme.html">About Me</a></li>
+          <li><a href="single.html">Songs</a></li>
+          <li><a href="merch.html">Merch</a></li>
+        </ul>
+      </nav>
+    <div class="container">
+        <div class="header">
+            <h1>Official EGgskriiXX Merch</h1>
+            <p>Rep your favorite artist with these exclusive designs</p>
+        </div>
+
+        <div class="merch-grid">
+            <div class="merch-item">
+                <div class="merch-image t-shirt" style="background-color: #ffffff;">
+                    <div class="logo-overlay">
+                        <img src="sticker.png" alt="Logo T-Shirt">
+                    </div>
+                </div>
+                <div class="merch-info">
+                    <h3>EGgskriiXX New Logo Sticker</h3>
+                    <p>Premium sticker with the new logo</p>
+                    <div class="price">USD $2</div>
+                    <button class="buy-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="merch-item">
+                <div class="merch-image hoodie" style="background-color: #000000;">
+                    <div class="logo-overlay">
+                        <img src="pfp.png" alt="Logo Hoodie">
+                    </div>
+                </div>
+                <div class="merch-info">
+                    <h3>EGgskriiXX Classic Logo Hoodie</h3>
+                    <p>Cozy hoodie with embroidered logo</p>
+                    <div class="price">USD $20</div>
+                    <button class="buy-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="merch-item">
+                <div class="merch-image cap" style="background-color: #333333;">
+                    <div class="logo-overlay">
+                        <img src="pfp.png" alt="Logo Cap">
+                    </div>
+                </div>
+                <div class="merch-info">
+                    <h3>EGgskriiXX Classic Logo Cap</h3>
+                    <p>Adjustable cap with embroidered logo</p>
+                    <div class="price">USD $10</div>
+                    <button class="buy-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
